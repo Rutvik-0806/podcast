@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micro Podcast - Podcasts</title>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <link rel="icon" href="logomicro.jpg" type="image/x-icon">
+
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="Micro">
+            </a>
+
+            <nav>
+                <nav>
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="podcast.html" class="nav-link" id="Active">Podcast</a></li>
+                        <li><a href="host.html" class="nav-link">Host</a></li>
+                        <!-- <li><a href="#footer1" class="nav-link">Contact</a></li> -->
+                        <li><a href="change.html" class="nav-link">Logout</a></li>
+
+                    </ul>
+                </nav>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="podcast-categories">
+                <h2 class="gradient-title">Explore Podcasts</h2>
+
+                <div id="podcast-sections">
+                    <div class="podcast-section" id="top-picks">
+                        <h3 class="section-title">Fresh & New</h3>
+                        <div class="podcast-grid" id="top-picks-grid">
+                            <!-- Podcast cards will be inserted here -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="PrakharKePravachanImages/samayraina.jpg" alt="Samay Raina">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Aug 01, 2024</div>
+                                        <div class="episode-number">Episodes: 08</div>
+                                    </div>
+                                    <h3 class="episode-title">Samay Raina</h3>
+                                    <audio id="audio88" src="podcast_music/SamayRaina.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio88')">Play/Pause</button>
+                                        <button onclick="skip('audio88', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio88', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio88', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio88', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Episode 2 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="PrakharKePravachanImages/elvishyadav.jpg" alt="Elvish Yadav">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Dec 19, 2024</div>
+                                        <div class="episode-number">Episodes: 01</div>
+                                    </div>
+                                    <h3 class="episode-title">Elvish Yadav-Systumm</h3>
+                                    <audio id="audio11" src="podcast_music/SamayRaina.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio11')">Play/Pause</button>
+                                        <button onclick="skip('audio11', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio11', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio11', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio11', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Episode 3 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="PrakharKePravachanImages/maheepsingh.jpg" alt="Maheep Singh">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Aug 22, 2024</div>
+                                        <div class="episode-number">Episodes: 05</div>
+                                    </div>
+                                    <h3 class="episode-title">Maheep Singh</h3>
+                                    <audio id="audio55" src="podcast_music/SamayRaina.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio55')">Play/Pause</button>
+                                        <button onclick="skip('audio55', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio55', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio55', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio55', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Episode 4 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="RajShimani/Dawood.jpg" alt="Dawood Ibrahim">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Feb 15, 2025</div>
+                                        <div class="episode-number">Episodes: 07</div>
+                                    </div>
+                                    <h3 class="episode-title">Mafia In India Dawood Ibrahim</h3>
+                                    <audio id="audio7p" src="podcast_music/indiabecomesbharat.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio7p')">Play/Pause</button>
+                                        <button onclick="skip('audio7p', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio7p', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio7p', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio7p', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Episode 5 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="RajShimani/army.jpg" alt="Tube Preamps Episode">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Aug 13, 2024</div>
+                                        <div class="episode-number">Episodes: 05</div>
+                                    </div>
+                                    <h3 class="episode-title">Most Dangerous Army Unit In India</h3>
+                                    <audio id="audio5p" src="podcast_music/indiabecomesbharat.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio5p')">Play/Pause</button>
+                                        <button onclick="skip('audio5p', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio5p', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio5p', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio5p', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Episode 6 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.2s;">
+                                <div class="episode-image">
+                                    <img src="RajShimani/mahakumbh.jpg" alt="Mahakumbh">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Jan 25, 2025</div>
+                                        <div class="episode-number">Episodes: 02</div>
+                                    </div>
+                                    <h3 class="episode-title">Mahakumbh</h3>
+                                    <audio id="audio2p" src="podcast_music/bhagavadgita.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio2p')">Play/Pause</button>
+                                        <button onclick="skip('audio2p', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio2p', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio2p', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio2p', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Episode 7 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="RajShimani/TipsForBoardExam.jpg" alt="Prashant Kirad">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Feb 11, 2025</div>
+                                        <div class="episode-number">Episodes: 01</div>
+                                    </div>
+                                    <h3 class="episode-title">Tips for Board Exams</h3>
+                                    </h3>
+                                    <audio id="audio1p" src="podcast_music/indiabecomesbharat.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio1p')">Play/Pause</button>
+                                        <button onclick="skip('audio1p', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio1p', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio1p', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio1p', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Episode 8 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="RanveerAllahbadiaImages/DharmikMotivation.jpg" alt="Dharmik Motivation">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Jan 06, 2025</div>
+                                        <div class="episode-number">Episodes: 04</div>
+                                    </div>
+                                    <h3 class="episode-title">Dharmik Motivation</h3>
+                                    <audio id="audio4" src="podcast_music/bhagvadgita.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio4')">Play/Pause</button>
+                                        <button onclick="skip('audio4', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio4', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio4', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio4', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Episode 9 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="RanveerAllahbadiaImages/krishnaanddevi.jpg" alt="Krishna & Devi">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Oct 30, 2024</div>
+                                        <div class="episode-number">Episodes: 05</div>
+                                    </div>
+                                    <h3 class="episode-title">Krishna & Devi</h3>
+                                    <audio id="audio5" src="podcast_music/bhagavadgita.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio5')">Play/Pause</button>
+                                        <button onclick="skip('audio5', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio5', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio5', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio5', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Episode 10 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="PrakharKePravachanImages/philosophy.jpg" alt="Rahgir">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Jan 23, 2025</div>
+                                        <div class="episode-number">Episodes: 07</div>
+                                    </div>
+                                    <h3 class="episode-title">Satya Speaks</h3>
+                                    <audio id="audio77" src="podcast_music/indiabecomesbharat.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio77')">Play/Pause</button>
+                                        <button onclick="skip('audio77', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio77', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio77', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio77', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="podcast-section" id="most-played">
+                        <h3 class="section-title">Most Played This Week</h3>
+                        <div class="podcast-grid" id="top-picks-grid">
+                            <!-- Podcast cards will be inserted here -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="PrakharKePravachanImages/philosophy.jpg" alt="Rahgir">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Jan 23, 2025</div>
+                                        <div class="episode-number">Episodes: 07</div>
+                                    </div>
+                                    <h3 class="episode-title">Satya Speaks</h3>
+                                    <audio id="audio77" src="podcast_music/indiabecomesbharat.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio77')">Play/Pause</button>
+                                        <button onclick="skip('audio77', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio77', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio77', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio77', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- Episode 2 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="RajShimani/TipsForBoardExam.jpg" alt="Prashant Kirad">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Feb 11, 2025</div>
+                                        <div class="episode-number">Episodes: 01</div>
+                                    </div>
+                                    <h3 class="episode-title">Tips for Board Exams</h3>
+                                    </h3>
+                                    <audio id="audio1p" src="podcast_music/indiabecomesbharat.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio1p')">Play/Pause</button>
+                                        <button onclick="skip('audio1p', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio1p', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio1p', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio1p', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- Episode 3 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.2s;">
+                                <div class="episode-image">
+                                    <img src="RajShimani/mahakumbh.jpg" alt="Mahakumbh">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Jan 25, 2025</div>
+                                        <div class="episode-number">Episodes: 02</div>
+                                    </div>
+                                    <h3 class="episode-title">Mahakumbh</h3>
+                                    <audio id="audio2p" src="podcast_music/bhagavadgita.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio2p')">Play/Pause</button>
+                                        <button onclick="skip('audio2p', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio2p', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio2p', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio2p', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            
+                            <!-- Episode 4 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="RanveerAllahbadiaImages/DharmikMotivation.jpg" alt="Dharmik Motivation">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Jan 06, 2025</div>
+                                        <div class="episode-number">Episodes: 04</div>
+                                    </div>
+                                    <h3 class="episode-title">Dharmik Motivation</h3>
+                                    <audio id="audio4" src="podcast_music/bhagvadgita.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio4')">Play/Pause</button>
+                                        <button onclick="skip('audio4', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio4', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio4', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio4', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Episode 5 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="RanveerAllahbadiaImages/hanuman.jpg" alt="Hanuman Chalisa">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Jan 20, 2024</div>
+                                        <div class="episode-number">Episodes: 03</div>
+                                    </div>
+                                    <h3 class="episode-title">Hanuman Ji</h3>
+                                    <audio id="audio3" src="podcast_music/Hanuman-chalisa.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio3')">Play/Pause</button>
+                                        <button onclick="skip('audio3', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio3', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio3', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio3', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Episode 6 -->
+                            <div class="episode-card fade-in" style="animation-delay: 0.2s;">
+                                <div class="episode-image">
+                                    <img src="RanveerAllahbadiaImages/mahabharat.jpg" alt="Mahabharat">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Feb 18, 2023</div>
+                                        <div class="episode-number">Episodes: 02</div>
+                                    </div>
+                                    <h3 class="episode-title">Mahabharat - Chapter 1</h3>
+                                    <audio id="audio2" src="podcast_music/bhagavadgita.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio2')">Play/Pause</button>
+                                        <button onclick="skip('audio2', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio2', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio2', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio2', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Episode 7-->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="PrakharKePravachanImages/elvishyadav.jpg" alt="Elvish Yadav">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Dec 19, 2024</div>
+                                        <div class="episode-number">Episodes: 01</div>
+                                    </div>
+                                    <h3 class="episode-title">Elvish Yadav-Systumm</h3>
+                                    <audio id="audio11" src="podcast_music/SamayRaina.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio11')">Play/Pause</button>
+                                        <button onclick="skip('audio11', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio11', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio11', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio11', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Episode 8-->
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="RajShimani/darkrealityofindianmarriages.jpg" alt="Dark Reality">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Sep 07, 2024</div>
+                                        <div class="episode-number">Episodes: 08</div>
+                                    </div>
+                                    <h3 class="episode-title">Dark Reality Of Indian Marriages</h3>
+                                    <audio id="audio8p" src="podcast_music/indiabecomesbharat.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio8p')">Play/Pause</button>
+                                        <button onclick="skip('audio8p', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio8p', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio8p', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio8p', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="podcast-section" id="new-releases">
+                        <h3 class="section-title">Editor's Top Picks</h3>
+                        <!-- Episode-1 -->
+                        <div class="podcast-grid" id="top-picks-grid">
+                            <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                                <div class="episode-image">
+                                    <img src="RajShimani/darkrealityofindianmarriages.jpg" alt="Dark Reality">
+                                </div>
+                                <div class="episode-info">
+                                    <div class="episode-meta">
+                                        <div class="episode-date">Sep 07, 2024</div>
+                                        <div class="episode-number">Episodes: 08</div>
+                                    </div>
+                                    <h3 class="episode-title">Dark Reality Of Indian Marriages</h3>
+                                    <audio id="audio8p" src="podcast_music/indiabecomesbharat.m4a"></audio>
+                                    <div class="audio-controls">
+                                        <button onclick="togglePlayPause('audio8p')">Play/Pause</button>
+                                        <button onclick="skip('audio8p', -10)">Rewind 10s</button>
+                                        <button onclick="skip('audio8p', 10)">Forward 10s</button>
+                                        <button onclick="setVolume('audio8p', 0.1)">Volume Down</button>
+                                        <button onclick="setVolume('audio8p', 0.9)">Volume Up</button>
+                                    </div>
+                                </div>
+                            </div>
+                        <!-- Episode-2 -->
+                        <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                            <div class="episode-image">
+                                <img src="PrakharKePravachanImages/elvishyadav.jpg" alt="Elvish Yadav">
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-meta">
+                                    <div class="episode-date">Dec 19, 2024</div>
+                                    <div class="episode-number">Episodes: 01</div>
+                                </div>
+                                <h3 class="episode-title">Elvish Yadav-Systumm</h3>
+                                <audio id="audio11" src="podcast_music/SamayRaina.m4a"></audio>
+                                <div class="audio-controls">
+                                    <button onclick="togglePlayPause('audio11')">Play/Pause</button>
+                                    <button onclick="skip('audio11', -10)">Rewind 10s</button>
+                                    <button onclick="skip('audio11', 10)">Forward 10s</button>
+                                    <button onclick="setVolume('audio11', 0.1)">Volume Down</button>
+                                    <button onclick="setVolume('audio11', 0.9)">Volume Up</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Episode-3 -->
+                        <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                            <div class="episode-image">
+                                <img src="PrakharKePravachanImages/maheepsingh.jpg" alt="Maheep Singh">
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-meta">
+                                    <div class="episode-date">Aug 22, 2024</div>
+                                    <div class="episode-number">Episodes: 05</div>
+                                </div>
+                                <h3 class="episode-title">Maheep Singh</h3>
+                                <audio id="audio55" src="podcast_music/SamayRaina.m4a"></audio>
+                                <div class="audio-controls">
+                                    <button onclick="togglePlayPause('audio55')">Play/Pause</button>
+                                    <button onclick="skip('audio55', -10)">Rewind 10s</button>
+                                    <button onclick="skip('audio55', 10)">Forward 10s</button>
+                                    <button onclick="setVolume('audio55', 0.1)">Volume Down</button>
+                                    <button onclick="setVolume('audio55', 0.9)">Volume Up</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Episode-4 -->
+                        <div class="episode-card fade-in" style="animation-delay: 0.2s;">
+                            <div class="episode-image">
+                                <img src="RajShimani/mahakumbh.jpg" alt="Mahakumbh">
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-meta">
+                                    <div class="episode-date">Jan 25, 2025</div>
+                                    <div class="episode-number">Episodes: 02</div>
+                                </div>
+                                <h3 class="episode-title">Mahakumbh</h3>
+                                <audio id="audio2p" src="podcast_music/bhagavadgita.m4a"></audio>
+                                <div class="audio-controls">
+                                    <button onclick="togglePlayPause('audio2p')">Play/Pause</button>
+                                    <button onclick="skip('audio2p', -10)">Rewind 10s</button>
+                                    <button onclick="skip('audio2p', 10)">Forward 10s</button>
+                                    <button onclick="setVolume('audio2p', 0.1)">Volume Down</button>
+                                    <button onclick="setVolume('audio2p', 0.9)">Volume Up</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Episode-5 -->
+                        <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                            <div class="episode-image">
+                                <img src="RanveerAllahbadiaImages/BhagwadGeeta.jpg" alt="Bhagavad Gita">
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-meta">
+                                    <div class="episode-date">Aug 24, 2024</div>
+                                    <div class="episode-number">Episodes: 01</div>
+                                </div>
+                                <h3 class="episode-title">Bhagavad Gita - Chapter 1</h3>
+                                <audio id="audio1" src="podcast_music/bhagavadgita.m4a"></audio>
+                                <div class="audio-controls">
+                                    <button onclick="togglePlayPause('audio1')">Play/Pause</button>
+                                    <button onclick="skip('audio1', -10)">Rewind 10s</button>
+                                    <button onclick="skip('audio1', 10)">Forward 10s</button>
+                                    <button onclick="setVolume('audio1', 0.1)">Volume Down</button>
+                                    <button onclick="setVolume('audio1', 0.9)">Volume Up</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Episode-6 -->
+                        <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                            <div class="episode-image">
+                                <img src="RanveerAllahbadiaImages/shivjikaaslighar.jpg" alt="Shivji Ka Asli Ghar">
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-meta">
+                                    <div class="episode-date">Jan 22, 2022</div>
+                                    <div class="episode-number">Episodes: 06</div>
+                                </div>
+                                <h3 class="episode-title">Shivji Ka Asli Ghar</h3>
+                                <audio id="audio6" src="podcast_music/bhagavadgita.m4a"></audio>
+                                <div class="audio-controls">
+                                    <button onclick="togglePlayPause('audio6')">Play/Pause</button>
+                                    <button onclick="skip('audio6', -10)">Rewind 10s</button>
+                                    <button onclick="skip('audio6', 10)">Forward 10s</button>
+                                    <button onclick="setVolume('audio6', 0.1)">Volume Down</button>
+                                    <button onclick="setVolume('audio6', 0.9)">Volume Up</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Episode-7 -->
+                        <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                            <div class="episode-image">
+                                <img src="RanveerAllahbadiaImages/tantravidya.jpg" alt="Tantra Vidya">
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-meta">
+                                    <div class="episode-date">Aug 23, 2023</div>
+                                    <div class="episode-number">Episodes: 07</div>
+                                </div>
+                                <h3 class="episode-title">Tantra Vidya</h3>
+                                <audio id="audio7" src="podcast_music/bhagavadgita.m4a"></audio>
+                                <div class="audio-controls">
+                                    <button onclick="togglePlayPause('audio7')">Play/Pause</button>
+                                    <button onclick="skip('audio7', -10)">Rewind 10s</button>
+                                    <button onclick="skip('audio7', 10)">Forward 10s</button>
+                                    <button onclick="setVolume('audio7', 0.1)">Volume Down</button>
+                                    <button onclick="setVolume('audio7', 0.9)">Volume Up</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Episode-8 -->
+                        <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                            <div class="episode-image">
+                                <img src="RanveerAllahbadiaImages/gods cheat codes.jpg" alt="God's Cheat Codes">
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-meta">
+                                    <div class="episode-date">Jan 10, 2023</div>
+                                    <div class="episode-number">Episodes: 08</div>
+                                </div>
+                                <h3 class="episode-title">God's Cheat Codes</h3>
+                                <audio id="audio8" src="podcast_music/indiabecomesbharat.m4a"></audio>
+                                <div class="audio-controls">
+                                    <button onclick="togglePlayPause('audio8')">Play/Pause</button>
+                                    <button onclick="skip('audio8', -10)">Rewind 10s</button>
+                                    <button onclick="skip('audio8', 10)">Forward 10s</button>
+                                    <button onclick="setVolume('audio8', 0.1)">Volume Down</button>
+                                    <button onclick="setVolume('audio8', 0.9)">Volume Up</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Episode-9--->
+                        <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                            <div class="episode-image">
+                                <img src="RajShimani/Jaishankar.jpg" alt="Jai Shankar">
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-meta">
+                                    <div class="episode-date">Mar 14, 2024</div>
+                                    <div class="episode-number">Episodes: 06</div>
+                                </div>
+                                <h3 class="episode-title">DR.S.Jaishankar Politics</h3>
+                                <audio id="audio6p" src="podcast_music/indiabecomesbharat.m4a"></audio>
+                                <div class="audio-controls">
+                                    <button onclick="togglePlayPause('audio6p')">Play/Pause</button>
+                                    <button onclick="skip('audio6p', -10)">Rewind 10s</button>
+                                    <button onclick="skip('audio6p', 10)">Forward 10s</button>
+                                    <button onclick="setVolume('audio6p', 0.1)">Volume Down</button>
+                                    <button onclick="setVolume('audio6p', 0.9)">Volume Up</button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Episode-10 -->
+                        <div class="episode-card fade-in" style="animation-delay: 0.1s;">
+                            <div class="episode-image">
+                                <img src="PrakharKePravachanImages/akshatgupta.jpg" alt="Akshat Gupta">
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-meta">
+                                    <div class="episode-date">Jun 07, 2024</div>
+                                    <div class="episode-number">Episodes: 04</div>
+                                </div>
+                                <h3 class="episode-title">Akshat Gupta</h3>
+                                <audio id="audio44" src="podcast_music/bhagavadgita.m4a"></audio>
+                                <div class="audio-controls">
+                                    <button onclick="togglePlayPause('audio44')">Play/Pause</button>
+                                    <button onclick="skip('audio44', -10)">Rewind 10s</button>
+                                    <button onclick="skip('audio44', 10)">Forward 10s</button>
+                                    <button onclick="setVolume('audio44', 0.1)">Volume Down</button>
+                                    <button onclick="setVolume('audio44', 0.9)">Volume Up</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        </div>
+        
+    </main>
+    </section>
+
+    </div>
+    </main>
+
+
+    <footer class="site-footer" id="footer1">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">
+                    <img src="logo.png" alt="Micro" class="footer-logo-img">
+                </a>
+                <p class="footer-text">
+                    As you step back into your world, remember: you carry within you the light of a thousand stories, the wisdom of countless journeys, and the strength to write your own legend. Until we meet again, brave soul.
+                </p>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Start A Conversation</h3>
+                <a href="mailto:hellomicropodcast@gmail.com" id="email">hellomicropodcast@gmail.com</a>
+                <a href="tel:+91 7567292016" id="contact">+91 7567292016</a>
+                <a href="tel:+91 9913885390" id="contact1">+91 9913885390</a>
+
+            </div>
+
+            <div class="footer-social">
+                <h3>Follow Us On:</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=61573385519481" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="https://x.com/hellomicropodc" target="_blank" aria-label="Twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+                    <a href="https://www.instagram.com/micropodcast1/?hl=en" target="_blank" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="https://soundcloud.com/hellomicropodcast" aria-label="Soundcloud"><ion-icon name="cloud-outline"></ion-icon></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 RutvikPatel. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <footer id="footerit" class="site-footer">Thanks For Visiting  My Site</footer>
+
+
+
+
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

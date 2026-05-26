@@ -1,0 +1,396 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Podcast Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" href="login.png" type="image/x-icon">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #000033;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 15px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            margin: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+                margin: 5px;
+            }
+        }
+
+        .form {
+            padding: 20px;
+        }
+
+        @media (max-width: 480px) {
+            .form {
+                padding: 15px 10px;
+            }
+        }
+
+        h2 {
+            font-size: clamp(24px, 5vw, 32px);
+            margin-bottom: 20px;
+            text-align: center;
+            color: #00ffff;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        input {
+            width: 100%;
+            padding: clamp(12px, 3vw, 15px) clamp(15px, 4vw, 20px);
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            border-radius: 10px;
+            color: white;
+            font-size: clamp(14px, 3vw, 16px);
+            transition: all 0.3s ease;
+        }
+
+        input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .password-group {
+            position: relative;
+        }
+
+        .toggle-password {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: rgba(255, 255, 255, 0.6);
+            cursor: pointer;
+            z-index: 10;
+            font-size: clamp(14px, 3vw, 16px);
+        }
+
+        .error {
+            color: #ff4444;
+            font-size: clamp(12px, 2.5vw, 14px);
+            margin-top: 5px;
+            min-height: 20px;
+        }
+
+        button {
+            width: 100%;
+            padding: clamp(12px, 3vw, 15px);
+            margin: 15px 0;
+            background: linear-gradient(45deg, #000066, #000099);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: clamp(16px, 3.5vw, 18px);
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (hover: hover) {
+            button:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+                background: linear-gradient(45deg, #000099, #0000cc);
+            }
+        }
+
+        .toggle-link {
+            text-align: center;
+            margin-top: 20px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: clamp(14px, 3vw, 16px);
+        }
+
+        .toggle-link span {
+            color: #00ffff;
+            cursor: pointer;
+            text-decoration: underline;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        #dashboard {
+            text-align: center;
+        }
+
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: clamp(15px, 4vw, 20px);
+            margin-top: clamp(20px, 5vw, 30px);
+        }
+
+        .podcast-button {
+            background: linear-gradient(45deg, #003366, #006699);
+            width: min(300px, 90%);
+            padding: clamp(15px, 4vw, 20px);
+            font-size: clamp(18px, 4vw, 20px);
+        }
+
+        @media (hover: hover) {
+            .podcast-button:hover {
+                background: linear-gradient(45deg, #004080, #0080b3);
+            }
+        }
+
+        #logoutBtn {
+            background: linear-gradient(45deg, #660000, #990000);
+            width: min(200px, 70%);
+        }
+
+        @media (hover: hover) {
+            #logoutBtn:hover {
+                background: linear-gradient(45deg, #800000, #b30000);
+            }
+        }
+
+        .decorative-line {
+            width: min(100px, 30%);
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #00ffff, transparent);
+            margin: clamp(15px, 4vw, 20px) auto;
+        }
+
+        /* Touch device optimizations */
+        @media (hover: none) {
+            button:active {
+                transform: translateY(1px);
+                background: linear-gradient(45deg, #000099, #0000cc);
+            }
+            
+            .podcast-button:active {
+                background: linear-gradient(45deg, #004080, #0080b3);
+            }
+            
+            #logoutBtn:active {
+                background: linear-gradient(45deg, #800000, #b30000);
+            }
+        }
+    </style>
+</head>
+<!-- Rest of the HTML remains the same -->
+<body>
+    <div class="container">
+        <div id="loginForm" class="form">
+            <h2>Welcome Back</h2>
+            <div class="decorative-line"></div>
+            <div class="input-group">
+                <input type="email" id="loginEmail" placeholder="Enter your email">
+                <div id="loginEmailError" class="error"></div>
+            </div>
+            <div class="input-group">
+                <div class="password-group">
+                    <input type="password" id="loginPassword" placeholder="Enter your password">
+                    <i class="fas fa-eye toggle-password" onclick="togglePassword('loginPassword')"></i>
+                </div>
+                <div id="loginPasswordError" class="error"></div>
+            </div>
+            <button onclick="login()">Login</button>
+            <div class="toggle-link">
+                New listener? <span onclick="toggleForm()">Create Account</span>
+            </div>
+        </div>
+
+        <div id="signupForm" class="form hidden">
+            <h2>Create Account</h2>
+            <div class="decorative-line"></div>
+            <div class="input-group">
+                <input type="email" id="signupEmail" placeholder="Enter your email">
+                <div id="signupEmailError" class="error"></div>
+            </div>
+            <div class="input-group">
+                <div class="password-group">
+                    <input type="password" id="signupPassword" placeholder="Create password">
+                    <i class="fas fa-eye toggle-password" onclick="togglePassword('signupPassword')"></i>
+                </div>
+                <div id="signupPasswordError" class="error"></div>
+            </div>
+            <button onclick="signup()">Sign Up</button>
+            <div class="toggle-link">
+                Already have an account? <span onclick="toggleForm()">Login</span>
+            </div>
+        </div>
+
+        <div id="dashboard" class="form hidden">
+            <h2>Welcome to Your Dashboard</h2>
+            <div class="decorative-line"></div>
+            <div class="button-container">
+                <button onclick="openPodcast()" class="podcast-button">
+                    <i class="fas fa-podcast"></i> Launch Podcast
+                </button>
+                <button onclick="logout()" id="logoutBtn">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript remains the same as it's already functional for both mobile and desktop
+        function validateEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+
+        function validatePassword(password) {
+            const minLength = password.length >= 8;
+            const hasUpper = /[A-Z]/.test(password);
+            const hasDigit = /[0-9]/.test(password);
+            
+            let errors = [];
+            if (!minLength) errors.push("8+ characters");
+            if (!hasUpper) errors.push("one uppercase letter");
+            if (!hasDigit) errors.push("one digit");
+            
+            return errors.length ? `Password must contain: ${errors.join(", ")}` : "";
+        }
+
+        function togglePassword(inputId) {
+            const input = document.getElementById(inputId);
+            const icon = input.nextElementSibling;
+            
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.classList.remove('fa-eye');
+                icon.classList.add('fa-eye-slash');
+            } else {
+                input.type = 'password';
+                icon.classList.remove('fa-eye-slash');
+                icon.classList.add('fa-eye');
+            }
+        }
+
+        function login() {
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+            let isValid = true;
+
+            if (!validateEmail(email)) {
+                document.getElementById('loginEmailError').textContent = 'Please enter a valid email';
+                isValid = false;
+            } else {
+                document.getElementById('loginEmailError').textContent = '';
+            }
+
+            const passwordError = validatePassword(password);
+            if (passwordError) {
+                document.getElementById('loginPasswordError').textContent = passwordError;
+                isValid = false;
+            } else {
+                document.getElementById('loginPasswordError').textContent = '';
+            }
+
+            if (!isValid) return;
+
+            const users = JSON.parse(localStorage.getItem('users') || '[]');
+            const user = users.find(u => u.email === email && u.password === password);
+
+            if (user) {
+                localStorage.setItem('currentUser', email);
+                showDashboard();
+            } else {
+                document.getElementById('loginPasswordError').textContent = 'Invalid email or password';
+            }
+        }
+
+        function signup() {
+            const email = document.getElementById('signupEmail').value;
+            const password = document.getElementById('signupPassword').value;
+            let isValid = true;
+
+            if (!validateEmail(email)) {
+                document.getElementById('signupEmailError').textContent = 'Please enter a valid email';
+                isValid = false;
+            } else {
+                document.getElementById('signupEmailError').textContent = '';
+            }
+
+            const passwordError = validatePassword(password);
+            if (passwordError) {
+                document.getElementById('signupPasswordError').textContent = passwordError;
+                isValid = false;
+            } else {
+                document.getElementById('signupPasswordError').textContent = '';
+            }
+
+            if (!isValid) return;
+
+            const users = JSON.parse(localStorage.getItem('users') || '[]');
+            
+            if (users.some(u => u.email === email)) {
+                document.getElementById('signupEmailError').textContent = 'Email already exists';
+                return;
+            }
+
+            users.push({ email, password });
+            localStorage.setItem('users', JSON.stringify(users));
+            toggleForm();
+            alert('Signup successful! Please login.');
+        }
+
+        function openPodcast() {
+            window.location.href = 'index.html';
+        }
+
+        function logout() {
+            localStorage.removeItem('currentUser');
+            document.getElementById('dashboard').classList.add('hidden');
+            document.getElementById('loginForm').classList.remove('hidden');
+            document.getElementById('loginEmail').value = '';
+            document.getElementById('loginPassword').value = '';
+        }
+
+        function toggleForm() {
+            document.getElementById('loginForm').classList.toggle('hidden');
+            document.getElementById('signupForm').classList.toggle('hidden');
+            document.querySelectorAll('.error').forEach(error => error.textContent = '');
+            document.querySelectorAll('input').forEach(input => input.value = '');
+        }
+
+        function showDashboard() {
+            document.getElementById('loginForm').classList.add('hidden');
+            document.getElementById('signupForm').classList.add('hidden');
+            document.getElementById('dashboard').classList.remove('hidden');
+        }
+
+        if (localStorage.getItem('currentUser')) {
+            showDashboard();
+        }
+    </script>
+</body>
+</html>
