@@ -3,12 +3,57 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
     <title>Micro Podcast</title>
     <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js"></script>
     <link rel="icon" href="logomicro.jpg" type="image/x-icon">
+    <style>
+        /* Additional critical responsive fixes that won't break original styles */
+        @media (max-width: 768px) {
+            .hero-title {
+                max-width: 100% !important;
+                height: auto !important;
+            }
+            .hero-title[style*="float: left"] {
+                float: none !important;
+                display: block !important;
+                margin: 0 auto 20px !important;
+                text-align: center !important;
+            }
+            .hero-content {
+                text-align: center;
+            }
+            .platform-links {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            .subscribe-section {
+                text-align: center;
+            }
+        }
+        @media (max-width: 480px) {
+            .episode-card .audio-controls button {
+                font-size: 10px;
+                padding: 4px 8px;
+                margin: 2px;
+            }
+            .newsletter-form {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .newsletter-form button {
+                width: 100%;
+            }
+            .footer-content {
+                text-align: center;
+            }
+            .social-links {
+                justify-content: center;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -19,7 +64,6 @@
                 <img src="logo.png" alt="Micro">
             </a>
 
-
             <div class="mobile-menu">
                 <button class="menu-toggle" aria-label="Toggle Menu">
                     <span></span>
@@ -28,18 +72,14 @@
                 </button>
             </div>
 
-
-            <nav>
-                <nav>
-                    <ul class="nav-list">
-                        <li><a href="index.html" class="nav-link"id="Active">Home</a></li>
-                        <li><a href="podcast.html" class="nav-link">Podcast</a></li>
-                        <li><a href="host.html" class="nav-link">Host</a></li>
-                        <li><a href="#footer1" class="nav-link">Contact Us</a></li>
-                        <li><a href="change.html" class="nav-link">Logout</a></li>
-
-                    </ul>
-                </nav>
+            <nav class="navbar">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link" id="Active">Home</a></li>
+                    <li><a href="podcast.html" class="nav-link">Podcast</a></li>
+                    <li><a href="host.html" class="nav-link">Host</a></li>
+                    <li><a href="#footer1" class="nav-link">Contact Us</a></li>
+                    <li><a href="change.html" class="nav-link">Logout</a></li>
+                </ul>
             </nav>
         </div>
     </header>
@@ -48,7 +88,7 @@
         <div class="container">
             <section class="hero">
                 <div class="hero-content">
-                    <img src="hero-title.png" alt="Podcast" class="hero-title" style="float: left;"/>
+                    <img src="hero-title.png" alt="Podcast" class="hero-title" style="float: left; max-width: 100%;"/>
                     <p class="hero-text">
                         In the depths of our shared silence, truth echoes eternal. Each story we share becomes a bridge between souls, connecting hearts across time. Welcome to a sanctuary where wisdom blooms in the garden of open minds.
                     </p>
@@ -64,7 +104,7 @@
                 </div>
 
                 <div class="hero-banner">
-                    <img src="hero-banner.png" alt="Vintage microphone">
+                    <img src="hero-banner.png" alt="Vintage microphone" style="max-width: 100%; height: auto;">
                 </div>
             </section>
         </div>
@@ -254,9 +294,8 @@
                 <p> 🎧 Join the Ultimate Podcast Experience – It’s Free!</p>
                 <p>🎙️ Your Next Favorite Podcast Awaits – Subscribe for Free!</p>
 
-
                 <form class="newsletter-form">
-                    <div class="input-wrapper">
+                    <div class="input-wrapper" style="flex:1">
                         <input type="email" class="newsletter-input" placeholder="Your Email Address" required
                             pattern="[^@\s]+@[^@\s]+\.[^@\s]+" title="Please enter a valid email address">
                         <div class="input-border"></div>
@@ -285,9 +324,7 @@
                     <a href="mailto:hellomicropodcast@gmail.com" id="email">hellomicropodcast@gmail.com</a>
                     <a href="tel:+91 7567292016" id="contact">+91 7567292016</a>
                     <a href="tel:+91 9913885390" id="contact1">+91 9913885390</a>
-
                   </footer>
-                  
             </div>
 
             <div class="footer-social">
@@ -297,24 +334,20 @@
                     <a href="https://x.com/hellomicropodc" target="_blank" aria-label="Twitter"><ion-icon name="logo-twitter"></ion-icon></a>
                     <a href="https://www.instagram.com/micropodcast1/?hl=en" target="_blank" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
                     <a href="https://soundcloud.com/hellomicropodcast" aria-label="Soundcloud"><ion-icon name="cloud-outline"></ion-icon></a>
-                
                 </div>
             </div>
         </div>
         <div class="footer-bottom">
             <div class="container">
                 <p>&copy; 2025 RutvikPatel. All Rights Reserved</p>
-
             </div>
         </div>
     </footer>
 
     <footer id="footerit" class="site-footer">Thanks For Visiting My Site</footer>
 
-
-
-        <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-        <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
 </body>
 
 </html>

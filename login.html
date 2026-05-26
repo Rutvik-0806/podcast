@@ -1,13 +1,10 @@
-
-
 <!DOCTYPE html>
 <html>
 <head>
     <title>Podcast Login</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="icon" href="login.png" type="image/x-icon">
-
     <style>
         * {
             margin: 0;
@@ -28,7 +25,7 @@
 
         .container {
             width: 100%;
-            max-width: 900px;
+            max-width: 450px;
             background: rgba(255, 255, 255, 0.05);
             border-radius: 20px;
             backdrop-filter: blur(10px);
@@ -37,21 +34,18 @@
             margin: 10px;
         }
 
-        @media (max-width: 768px) {
+        @media (max-width: 480px) {
             .container {
                 padding: 15px;
                 margin: 5px;
+            }
+            .form {
+                padding: 10px;
             }
         }
 
         .form {
             padding: 20px;
-        }
-
-        @media (max-width: 480px) {
-            .form {
-                padding: 15px 10px;
-            }
         }
 
         h2 {
@@ -126,6 +120,12 @@
             }
         }
 
+        @media (hover: none) {
+            button:active {
+                transform: translateY(1px);
+            }
+        }
+
         .toggle-link {
             text-align: center;
             margin-top: 20px;
@@ -162,21 +162,9 @@
             font-size: clamp(18px, 4vw, 20px);
         }
 
-        @media (hover: hover) {
-            .podcast-button:hover {
-                background: linear-gradient(45deg, #004080, #0080b3);
-            }
-        }
-
         #logoutBtn {
             background: linear-gradient(45deg, #660000, #990000);
             width: min(200px, 70%);
-        }
-
-        @media (hover: hover) {
-            #logoutBtn:hover {
-                background: linear-gradient(45deg, #800000, #b30000);
-            }
         }
 
         .decorative-line {
@@ -185,25 +173,8 @@
             background: linear-gradient(90deg, transparent, #00ffff, transparent);
             margin: clamp(15px, 4vw, 20px) auto;
         }
-
-        /* Touch device optimizations */
-        @media (hover: none) {
-            button:active {
-                transform: translateY(1px);
-                background: linear-gradient(45deg, #000099, #0000cc);
-            }
-            
-            .podcast-button:active {
-                background: linear-gradient(45deg, #004080, #0080b3);
-            }
-            
-            #logoutBtn:active {
-                background: linear-gradient(45deg, #800000, #b30000);
-            }
-        }
     </style>
 </head>
-<!-- Rest of the HTML remains the same -->
 <body>
     <div class="container">
         <div id="loginForm" class="form">
@@ -261,7 +232,6 @@
     </div>
 
     <script>
-        // JavaScript remains the same as it's already functional for both mobile and desktop
         function validateEmail(email) {
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
             return emailRegex.test(email);

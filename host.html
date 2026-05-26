@@ -11,6 +11,54 @@
     <link rel="icon" href="logomicro.jpg" type="image/x-icon">
 
 
+    <style>
+        /* Responsive fixes for hosts page */
+        @media (max-width: 768px) {
+            .hosts-section {
+                padding-top: 100px;
+            }
+            .host-card {
+                flex-direction: column !important;
+                text-align: center;
+            }
+            .host-image {
+                float: none !important;
+                margin: 0 auto 20px !important;
+                display: block !important;
+                text-align: center;
+            }
+            .host-image img {
+                max-width: 200px;
+                border-radius: 50%;
+            }
+            .host-info {
+                display: block !important;
+                text-align: center;
+            }
+            .host-stats {
+                justify-content: center;
+            }
+            .host-name {
+                font-size: 24px;
+            }
+            .host-specialty {
+                font-size: 18px;
+            }
+        }
+        @media (max-width: 480px) {
+            .host-image img {
+                max-width: 150px;
+            }
+            .episode-card .audio-controls button {
+                font-size: 10px;
+                padding: 4px 6px;
+            }
+            .gradient-title1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+
 </head>
 
 <body>
@@ -72,7 +120,7 @@
                                             <div class="episode-number">Episodes: 01</div>
                                         </div>
                                         <h3 class="episode-title">Bhagavad Gita - Chapter 1</h3>
-                                        <audio id="audio1" src="podcast_music/bhagavadgita.m4a"></audio>
+                                        <audio id="audio1" src="podcast_music/Hanumann-chalisa.m4a"></audio>
                                         <div class="audio-controls">
                                             <button onclick="togglePlayPause('audio1')">Play/Pause</button>
                                             <button onclick="skip('audio1', -10)">Rewind 10s</button>
@@ -272,7 +320,7 @@
                                             <div class="episode-number">Episodes: 10</div>
                                         </div>
                                         <h3 class="episode-title">Jaya Kishori</h3>
-                                        <audio id="audio10" src="podcast_music/bhagavadgita.m4a"></audio>
+                                        <audio id="audio10" src="podcast_music/Hanumann-chalisa.m4a"></audio>
                                         <div class="audio-controls">
                                             <button onclick="togglePlayPause('audio7')">Play/Pause</button>
                                             <button onclick="skip('audio10', -10)">Rewind 10s</button>
@@ -475,7 +523,7 @@
                                             <div class="episode-number">Episodes: 02</div>
                                         </div>
                                         <h3 class="episode-title">Mahakumbh</h3>
-                                        <audio id="audio2p" src="podcast_music/bhagavadgita.m4a"></audio>
+                                        <audio id="audio2p" src="podcast_music/Hanumann-chalisa.m4a"></audio>
                                         <div class="audio-controls">
                                             <button onclick="togglePlayPause('audio2p')">Play/Pause</button>
                                             <button onclick="skip('audio2p', -10)">Rewind 10s</button>
@@ -697,7 +745,7 @@
                                         <div class="episode-number">Episodes: 03</div>
                                     </div>
                                     <h3 class="episode-title">Aachrya Prashant</h3>
-                                    <audio id="audio33" src="podcast_music/bhagavadgita.m4a"></audio>
+                                    <audio id="audio33" src="podcast_music/Hanumann-chalisa.m4a"></audio>
                                     <div class="audio-controls">
                                         <button onclick="togglePlayPause('audio33')">Play/Pause</button>
                                         <button onclick="skip('audio33', -10)">Rewind 10s</button>
@@ -719,7 +767,7 @@
                                         <div class="episode-number">Episodes: 04</div>
                                     </div>
                                     <h3 class="episode-title">Akshat Gupta</h3>
-                                    <audio id="audio44" src="podcast_music/bhagavadgita.m4a"></audio>
+                                    <audio id="audio44" src="podcast_music/Hanumann-chalisa.m4a"></audio>
                                     <div class="audio-controls">
                                         <button onclick="togglePlayPause('audio44')">Play/Pause</button>
                                         <button onclick="skip('audio44', -10)">Rewind 10s</button>
@@ -764,7 +812,7 @@
                                         <div class="episode-number">Episodes: 06</div>
                                     </div>
                                     <h3 class="episode-title">Ashu Ghai</h3>
-                                    <audio id="audio66" src="podcast_music/bhagavadgita.m4a"></audio>
+                                    <audio id="audio66" src="podcast_music/Hanumann-chalisa.m4a"></audio>
                                     <div class="audio-controls">
                                         <button onclick="togglePlayPause('audio66')">Play/Pause</button>
                                         <button onclick="skip('audio66', -10)">Rewind 10s</button>
